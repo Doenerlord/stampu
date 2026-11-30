@@ -1874,5 +1874,24 @@
     "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000734.000029654.html",
     "source": "PR TIMES (バンダイナムコフィルムワークス)"
+  },
+  {
+    "id": "3月31日まで開催中乗換案内アプリ安曇野モードでデジタルスタンプラリー道祖神に導かれる安曇野よりみち旅を開始",
+    "title": "長野県安曇野市 Commemorative Stamp Rally",
+    "titleJa": "【3月31日まで開催中】乗換案内アプリ「安曇野モード」でデジタルスタンプラリー・道祖神に導かれる安曇野よりみち旅を開始",
+    "organizer": "長野県安曇野市",
+    "description": "Official commemorative stamp rally organized by 長野県安曇野市. Collect stamps across participating stations and venues between 2026-11-30 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-11-30",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000054.000124262.html",
+    "source": "PR TIMES (長野県安曇野市)"
   }
 ]
