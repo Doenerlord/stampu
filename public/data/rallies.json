@@ -1893,5 +1893,80 @@
     "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000054.000124262.html",
     "source": "PR TIMES (長野県安曇野市)"
+  },
+  {
+    "id": "静岡駿河区丸子エリアをめぐる冬の思い出づくり匠宿エリア-スタンプラリー-2026冬開催匠宿エリアを堪能しよう",
+    "title": "株式会社 創造舎 Commemorative Stamp Rally",
+    "titleJa": "【静岡|駿河区丸子】エリアをめぐる冬の思い出づくり！「匠宿エリア スタンプラリー 2026冬」開催。匠宿エリアを堪能しよう。",
+    "organizer": "株式会社 創造舎",
+    "description": "Official commemorative stamp rally organized by 株式会社 創造舎. Collect stamps across participating stations and venues between 2026-12-01 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-shinkansen-shizuoka",
+      "eki-jr-fujieda"
+    ],
+    "reward": "の発送をもって発表にかえさせていただきます",
+    "rewardJa": "の発送をもって発表にかえさせていただきます",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000221.000088159.html",
+    "source": "PR TIMES (株式会社 創造舎)"
+  },
+  {
+    "id": "愛媛温泉とpig-cafeを巡って旅の思い出を一冊に三福グループ4施設で12月1日から記念スタンプラリーを開始",
+    "title": "三福グループ Commemorative Stamp Rally",
+    "titleJa": "【愛媛】温泉とPig Cafeを巡って、旅の思い出を一冊に。三福グループ4施設で12月1日から記念スタンプラリーを開始",
+    "organizer": "三福グループ",
+    "description": "Official commemorative stamp rally organized by 三福グループ. Collect stamps across participating stations and venues between 2026-12-01 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000676.000004256.html",
+    "source": "PR TIMES (三福グループ)"
+  },
+  {
+    "id": "累計約6万人が参加した大人気の筑波山スタンプラリー-新たにhistoryコースを追加して12月1日から開催",
+    "title": "株式会社インプレスホールディングス Commemorative Stamp Rally",
+    "titleJa": "累計約6万人が参加した大人気の「筑波山スタンプラリー」 新たにHISTORYコースを追加して12月1日から開催！",
+    "organizer": "株式会社インプレスホールディングス",
+    "description": "Official commemorative stamp rally organized by 株式会社インプレスホールディングス. Collect stamps across participating stations and venues between 2026-12-01 and 2027-05-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-05-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "をプレゼントします",
+    "rewardJa": "をプレゼントします",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000007885.000005875.html",
+    "source": "PR TIMES (株式会社インプレスホールディングス)"
+  },
+  {
+    "id": "埼玉県飯能高麗の里山に隠された4つの秘宝の謎を解き明かそう-歩いて健康解いて脳トレヤマスタ-謎解きハイクスタンプラリー1",
+    "title": "株式会社インプレスホールディングス Commemorative Stamp Rally",
+    "titleJa": "埼玉県飯能・高麗の里山に隠された「4つの秘宝」の謎を解き明かそう！ 歩いて健康、解いて脳トレ「ヤマスタ 謎解きハイク・スタンプラリー」12月1日開始",
+    "organizer": "株式会社インプレスホールディングス",
+    "description": "Official commemorative stamp rally organized by 株式会社インプレスホールディングス. Collect stamps across participating stations and venues between 2026-12-01 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "を受け取る",
+    "rewardJa": "を受け取る",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000007884.000005875.html",
+    "source": "PR TIMES (株式会社インプレスホールディングス)"
   }
 ]
