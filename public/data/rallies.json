@@ -1968,5 +1968,81 @@
     "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000007884.000005875.html",
     "source": "PR TIMES (株式会社インプレスホールディングス)"
+  },
+  {
+    "id": "三条カレーラーメン-冬のスタンプラリー第６弾",
+    "title": "三条市 Commemorative Stamp Rally",
+    "titleJa": "三条カレーラーメン 冬のスタンプラリー第６弾",
+    "organizer": "三条市",
+    "description": "Official commemorative stamp rally organized by 三条市. Collect stamps across participating stations and venues between 2026-12-02 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-02",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "【本件の概要】",
+    "rewardJa": "【本件の概要】",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000210.000082466.html",
+    "source": "PR TIMES (三条市)"
+  },
+  {
+    "id": "jaf奈良相撲ゆかりの地を巡る-大和まほろばドライブスタンプラリーを12月1日から開催",
+    "title": "JAF Commemorative Stamp Rally",
+    "titleJa": "【JAF奈良】「相撲ゆかりの地を巡る 大和まほろばドライブスタンプラリー」を12月1日から開催！",
+    "organizer": "JAF",
+    "description": "Official commemorative stamp rally organized by JAF. Collect stamps across participating stations and venues between 2026-12-01 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "、参加方法の詳細はこちらをご覧ください",
+    "rewardJa": "、参加方法の詳細はこちらをご覧ください",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000007869.000010088.html",
+    "source": "PR TIMES (JAF)"
+  },
+  {
+    "id": "くせになる宮ヶ瀬-水の郷商店街lineスタンプラリー開催中",
+    "title": "神奈川県 Commemorative Stamp Rally",
+    "titleJa": "くせになる宮ヶ瀬　水の郷商店街LINEスタンプラリー開催中！",
+    "organizer": "神奈川県",
+    "description": "Official commemorative stamp rally organized by 神奈川県. Collect stamps across participating stations and venues between 2026-10-20 and 2026-12-25 to claim exclusive collector rewards.",
+    "validFrom": "2026-10-20",
+    "validUntil": "2026-12-25",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "の応募締切も12月25日（金曜日）です",
+    "rewardJa": "の応募締切も12月25日（金曜日）です",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001847.000108051.html",
+    "source": "PR TIMES (神奈川県)"
+  },
+  {
+    "id": "jaf宮城名取岩沼亘理山元みやぎ県南浜街道ふゆたびドライブスタンプラリー開催中",
+    "title": "JAF Commemorative Stamp Rally",
+    "titleJa": "【JAF宮城】名取×岩沼×亘理×山元『みやぎ県南浜街道ふゆたびドライブスタンプラリー』開催中！",
+    "organizer": "JAF",
+    "description": "Official commemorative stamp rally organized by JAF. Collect stamps across participating stations and venues between 2026-12-01 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "の詳細はこちら",
+    "rewardJa": "の詳細はこちら",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000007924.000010088.html",
+    "source": "PR TIMES (JAF)"
   }
 ]
