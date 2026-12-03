@@ -2044,5 +2044,24 @@
     "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000007924.000010088.html",
     "source": "PR TIMES (JAF)"
+  },
+  {
+    "id": "ジョン万のふるさと土佐清水市内12か所を巡る-デジタルスタンプラリージョン万スタンプラリー開催",
+    "title": "ジョン万EXPO推進協議会 Commemorative Stamp Rally",
+    "titleJa": "ジョン万のふるさと・土佐清水市内12か所を巡る　デジタルスタンプラリー「ジョン万スタンプラリー」開催！",
+    "organizer": "ジョン万EXPO推進協議会",
+    "description": "Official commemorative stamp rally organized by ジョン万EXPO推進協議会. Collect stamps across participating stations and venues between 2026-12-01 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-01",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "が当たります！",
+    "rewardJa": "が当たります！",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000002.000193206.html",
+    "source": "PR TIMES (ジョン万EXPO推進協議会)"
   }
 ]
