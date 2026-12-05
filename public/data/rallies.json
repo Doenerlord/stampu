@@ -2063,5 +2063,24 @@
     "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000002.000193206.html",
     "source": "PR TIMES (ジョン万EXPO推進協議会)"
+  },
+  {
+    "id": "小田急-沿線ものがたり-エキタグスタンプラリー",
+    "title": "Railway Authority Commemorative Stamp Rally",
+    "titleJa": "小田急 沿線ものがたり エキタグスタンプラリー",
+    "organizer": "Railway Authority",
+    "description": "Official commemorative stamp rally organized by Railway Authority. Collect stamps across participating stations and venues between 2026-12-05 and 2027-03-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-05",
+    "validUntil": "2027-03-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "。本企画開催にあわせ、12月5日にエキタグを55駅に追加導入し、エキタグ設置駅を小田急線全駅に拡大",
+    "rewardJa": "。本企画開催にあわせ、12月5日にエキタグを55駅に追加導入し、エキタグ設置駅を小田急線全駅に拡大",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://www.tetsudo.com/event/62718/",
+    "source": "Tetsudo.com (Railway Authority)"
   }
 ]
