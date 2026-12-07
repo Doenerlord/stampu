@@ -2082,5 +2082,24 @@
     "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
     "officialUrl": "https://www.tetsudo.com/event/62718/",
     "source": "Tetsudo.com (Railway Authority)"
+  },
+  {
+    "id": "沖縄県竹富町公式島めぐりnftスタンプラリー12月14日スタート年間約83万人の来訪者を旅のあとも島とつながる関係人口へ",
+    "title": "メディアエクイティ株式会社 Commemorative Stamp Rally",
+    "titleJa": "沖縄県竹富町公式「島めぐりNFTスタンプラリー」12月14日スタート。年間約83万人の来訪者を、旅のあとも島とつながる“関係人口”へ",
+    "organizer": "メディアエクイティ株式会社",
+    "description": "Official commemorative stamp rally organized by メディアエクイティ株式会社. Collect stamps across participating stations and venues between 2026-12-07 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-07",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000249.000046191.html",
+    "source": "PR TIMES (メディアエクイティ株式会社)"
   }
 ]
