@@ -2101,5 +2101,100 @@
     "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000249.000046191.html",
     "source": "PR TIMES (メディアエクイティ株式会社)"
+  },
+  {
+    "id": "りそなグループ-bリーグオールスター2027愛知名古屋満喫スタンプラリーに中部国際空港セントレアも参加",
+    "title": "中部国際空港株式会社 Commemorative Stamp Rally",
+    "titleJa": "「【りそなグループ Bリーグオールスター2027】愛知・名古屋満喫スタンプラリー」に中部国際空港セントレアも参加！",
+    "organizer": "中部国際空港株式会社",
+    "description": "Official commemorative stamp rally organized by 中部国際空港株式会社. Collect stamps across participating stations and venues between 2026-12-02 and 2027-01-17 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-02",
+    "validUntil": "2027-01-17",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000744.000024522.html",
+    "source": "PR TIMES (中部国際空港株式会社)"
+  },
+  {
+    "id": "万富東大寺瓦窯跡デジタルスタンプラリー開催中",
+    "title": "岡山市 Commemorative Stamp Rally",
+    "titleJa": "万富東大寺瓦窯跡デジタルスタンプラリー開催中！",
+    "organizer": "岡山市",
+    "description": "Official commemorative stamp rally organized by 岡山市. Collect stamps across participating stations and venues between 2026-12-08 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-08",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "の発送をもってかえさせていただきます",
+    "rewardJa": "の発送をもってかえさせていただきます",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000176.000162207.html",
+    "source": "PR TIMES (岡山市)"
+  },
+  {
+    "id": "福岡市後援いつものランチをちょっと健康に管理栄養士が選ぶ福岡まちなか健康ランチスタンプラリーを1215より開催",
+    "title": "eatas株式会社 Commemorative Stamp Rally",
+    "titleJa": "【福岡市後援】いつものランチを、ちょっと健康に。「管理栄養士が選ぶ！福岡まちなか健康ランチスタンプラリー」を12/15より開催！",
+    "organizer": "eatas株式会社",
+    "description": "Official commemorative stamp rally organized by eatas株式会社. Collect stamps across participating stations and venues between 2026-12-08 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-08",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "をご用意いたしました",
+    "rewardJa": "をご用意いたしました",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000050.000077218.html",
+    "source": "PR TIMES (eatas株式会社)"
+  },
+  {
+    "id": "沖縄県竹富町8島をめぐるnftスタンプラリーを開催します",
+    "title": "東武トップツアーズ株式会社 Commemorative Stamp Rally",
+    "titleJa": "沖縄県竹富町8島をめぐる「NFTスタンプラリー」を開催します！",
+    "organizer": "東武トップツアーズ株式会社",
+    "description": "Official commemorative stamp rally organized by 東武トップツアーズ株式会社. Collect stamps across participating stations and venues between 2026-12-08 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-08",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "等含め次を参照ください)",
+    "rewardJa": "等含め次を参照ください)",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000458.000072120.html",
+    "source": "PR TIMES (東武トップツアーズ株式会社)"
+  },
+  {
+    "id": "京葉線総武線武蔵野線-エキタグスタンプラリー",
+    "title": "東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催 Commemorative Stamp Rally",
+    "titleJa": "京葉線・総武線・武蔵野線 エキタグスタンプラリー",
+    "organizer": "東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催",
+    "description": "Official commemorative stamp rally organized by 東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催. Collect stamps across participating stations and venues between 2026-12-18 and 2027-03-22 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-18",
+    "validUntil": "2027-03-22",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "。また、両達成スタンプの全種獲得で、「全達成スタンプ」およびスマートフォン用壁紙データをプレゼント",
+    "rewardJa": "。また、両達成スタンプの全種獲得で、「全達成スタンプ」およびスマートフォン用壁紙データをプレゼント",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://www.tetsudo.com/event/62732/",
+    "source": "Tetsudo.com (東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催)"
   }
 ]
