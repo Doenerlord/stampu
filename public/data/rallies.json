@@ -2196,5 +2196,46 @@
     "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
     "officialUrl": "https://www.tetsudo.com/event/62732/",
     "source": "Tetsudo.com (東日本は、「京葉線・総武線・武蔵野線エキタグスタンプラリー」を開催)"
+  },
+  {
+    "id": "博覧会史上初デジタル融合型greenexpo-2027公式スタンプラリーを実施します",
+    "title": "神奈川県 Commemorative Stamp Rally",
+    "titleJa": "博覧会史上初！「デジタル融合型」GREEN×EXPO 2027公式スタンプラリーを実施します！",
+    "organizer": "神奈川県",
+    "description": "Official commemorative stamp rally organized by 神奈川県. Collect stamps across participating stations and venues between 2026-12-09 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-09",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "castle-100-023",
+      "eki-yokohama",
+      "aqua-enoshima",
+      "shop-jrt-shinyokohama",
+      "museum-odawarajou",
+      "museum--156a9665"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001871.000108051.html",
+    "source": "PR TIMES (神奈川県)"
+  },
+  {
+    "id": "押したスタンプがスマホにも届くシヤチハタが提供する博覧会史上初のデジタル融合型スタンプラリーをgreenexpo-202",
+    "title": "シヤチハタ株式会社 Commemorative Stamp Rally",
+    "titleJa": "押したスタンプが、スマホにも届く。シヤチハタが提供する博覧会史上初の「デジタル融合型スタンプラリー」をGREEN×EXPO 2027にて採用",
+    "organizer": "シヤチハタ株式会社",
+    "description": "Official commemorative stamp rally organized by シヤチハタ株式会社. Collect stamps across participating stations and venues between 2027-03-19 and 2027-09-26 to claim exclusive collector rewards.",
+    "validFrom": "2027-03-19",
+    "validUntil": "2027-09-26",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000438.000005556.html",
+    "source": "PR TIMES (シヤチハタ株式会社)"
   }
 ]
