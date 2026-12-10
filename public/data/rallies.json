@@ -2237,5 +2237,100 @@
     "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000438.000005556.html",
     "source": "PR TIMES (シヤチハタ株式会社)"
+  },
+  {
+    "id": "2027ゆめきぼ八福スタンプラリーを開催相模鉄道",
+    "title": "相鉄グループ Commemorative Stamp Rally",
+    "titleJa": "「2027ゆめきぼ八福スタンプラリー」を開催【相模鉄道】",
+    "organizer": "相鉄グループ",
+    "description": "Official commemorative stamp rally organized by 相鉄グループ. Collect stamps across participating stations and venues between 2026-12-19 and 2027-02-07 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-19",
+    "validUntil": "2027-02-07",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "を手に入れよう！",
+    "rewardJa": "を手に入れよう！",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000092.000136108.html",
+    "source": "PR TIMES (相鉄グループ)"
+  },
+  {
+    "id": "アプリ不要スマホ片手に市内25か所の名所を巡る冬のデジタル探訪加古川デジタルbingoスタンプラリー開催中",
+    "title": "加古川市 Commemorative Stamp Rally",
+    "titleJa": "アプリ不要！スマホ片手に市内25か所の名所を巡る冬のデジタル探訪『加古川デジタルBINGOスタンプラリー』開催中！",
+    "organizer": "加古川市",
+    "description": "Official commemorative stamp rally organized by 加古川市. Collect stamps across participating stations and venues between 2026-11-21 and 2027-02-21 to claim exclusive collector rewards.",
+    "validFrom": "2026-11-21",
+    "validUntil": "2027-02-21",
+    "stampIds": [
+      "eki-shinkansen-furukawa",
+      "shrine-ichinomiya-62",
+      "eki-jr-kakogawa"
+    ],
+    "reward": "します",
+    "rewardJa": "します",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000248.000084250.html",
+    "source": "PR TIMES (加古川市)"
+  },
+  {
+    "id": "相模原市中央区歩いて見つける-まちの魅力中央区スタンプラリーを実施します",
+    "title": "相模原市 Commemorative Stamp Rally",
+    "titleJa": "【相模原市中央区】『歩いて見つける まちの魅力！中央区スタンプラリー』を実施します",
+    "organizer": "相模原市",
+    "description": "Official commemorative stamp rally organized by 相模原市. Collect stamps across participating stations and venues between 2026-12-10 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-10",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000669.000072959.html",
+    "source": "PR TIMES (相模原市)"
+  },
+  {
+    "id": "jaf山形西村山1市4町を周る山形どまんなか探訪スタンプラリー開催中",
+    "title": "JAF Commemorative Stamp Rally",
+    "titleJa": "【JAF山形】西村山1市4町を周る「山形どまんなか探訪スタンプラリー」開催中！",
+    "organizer": "JAF",
+    "description": "Official commemorative stamp rally organized by JAF. Collect stamps across participating stations and venues between 2026-11-21 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-11-21",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "の詳細はこちら",
+    "rewardJa": "の詳細はこちら",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000007953.000010088.html",
+    "source": "PR TIMES (JAF)"
+  },
+  {
+    "id": "相鉄-2027ゆめきぼ八福スタンプラリー",
+    "title": "Railway Authority Commemorative Stamp Rally",
+    "titleJa": "相鉄 2027ゆめきぼ八福スタンプラリー",
+    "organizer": "Railway Authority",
+    "description": "Official commemorative stamp rally organized by Railway Authority. Collect stamps across participating stations and venues between 2026-12-19 and 2027-02-07 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-19",
+    "validUntil": "2027-02-07",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "。対象店舗は、SOTETSU GOODS STORE二俣川、ファミリーマートの相鉄瀬谷駅店、相鉄湘南台駅店",
+    "rewardJa": "。対象店舗は、SOTETSU GOODS STORE二俣川、ファミリーマートの相鉄瀬谷駅店、相鉄湘南台駅店",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://www.tetsudo.com/event/62768/",
+    "source": "Tetsudo.com (Railway Authority)"
   }
 ]
