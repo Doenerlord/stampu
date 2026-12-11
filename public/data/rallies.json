@@ -2332,5 +2332,24 @@
     "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
     "officialUrl": "https://www.tetsudo.com/event/62768/",
     "source": "Tetsudo.com (Railway Authority)"
+  },
+  {
+    "id": "愛知名古屋満喫スタンプラリーに参加してigアリーナから柳原通商店街へ",
+    "title": "名古屋ダイヤモンドドルフィンズ株式会社 Commemorative Stamp Rally",
+    "titleJa": "「愛知・名古屋満喫スタンプラリー」に参加して、IGアリーナから柳原通商店街へ！",
+    "organizer": "名古屋ダイヤモンドドルフィンズ株式会社",
+    "description": "Official commemorative stamp rally organized by 名古屋ダイヤモンドドルフィンズ株式会社. Collect stamps across participating stations and venues between 2026-12-11 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-11",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000113.000171266.html",
+    "source": "PR TIMES (名古屋ダイヤモンドドルフィンズ株式会社)"
   }
 ]
