@@ -2351,5 +2351,23 @@
     "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000113.000171266.html",
     "source": "PR TIMES (名古屋ダイヤモンドドルフィンズ株式会社)"
+  },
+  {
+    "id": "京成-津田沼成田花咲町間開通100周年記念-デジタルスタンプラリー",
+    "title": "Railway Authority Commemorative Stamp Rally",
+    "titleJa": "京成 津田沼～成田花咲町間開通100周年記念 デジタルスタンプラリー",
+    "organizer": "Railway Authority",
+    "description": "Official commemorative stamp rally organized by Railway Authority. Collect stamps across participating stations and venues between 2026-12-24 and 2027-03-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-24",
+    "validUntil": "2027-03-31",
+    "stampIds": [
+      "eki-shinkansen-tsuruga",
+      "shop-naritasanshinshoji"
+    ],
+    "reward": "。",
+    "rewardJa": "。",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://www.tetsudo.com/event/62799/",
+    "source": "Tetsudo.com (Railway Authority)"
   }
 ]
