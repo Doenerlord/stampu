@@ -2369,5 +2369,24 @@
     "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
     "officialUrl": "https://www.tetsudo.com/event/62799/",
     "source": "Tetsudo.com (Railway Authority)"
+  },
+  {
+    "id": "岡山初開催サンリオ公式アプリomoide-badgeオモイデバッジで楽しむスタンプラリー-ハローキティと岡山をめぐってオ",
+    "title": "両備ホールディングス株式会社 Commemorative Stamp Rally",
+    "titleJa": "岡山初開催！サンリオ公式アプリ「Omoide Badge（オモイデバッジ）」で楽しむスタンプラリー　ハローキティと岡山をめぐって、オリジナルグッズを手に入れよう！",
+    "organizer": "両備ホールディングス株式会社",
+    "description": "Official commemorative stamp rally organized by 両備ホールディングス株式会社. Collect stamps across participating stations and venues between 2026-12-20 and 2027-01-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-20",
+    "validUntil": "2027-01-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "もご用意しました",
+    "rewardJa": "もご用意しました",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000656.000052428.html",
+    "source": "PR TIMES (両備ホールディングス株式会社)"
   }
 ]
