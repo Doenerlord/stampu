@@ -2388,5 +2388,117 @@
     "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000000656.000052428.html",
     "source": "PR TIMES (両備ホールディングス株式会社)"
+  },
+  {
+    "id": "郵便局のデジタルスタンプラリーの全国展開",
+    "title": "日本郵便 Commemorative Stamp Rally",
+    "titleJa": "郵便局のデジタルスタンプラリーの全国展開",
+    "organizer": "日本郵便",
+    "description": "Official commemorative stamp rally organized by 日本郵便. Collect stamps across participating stations and venues between 2026-12-16 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-16",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000161.000046038.html",
+    "source": "PR TIMES (日本郵便)"
+  },
+  {
+    "id": "jr西日本阪急京阪京都市営地下鉄でめぐる京都あちこちスタンプラリーを実施します",
+    "title": "JR西日本 Commemorative Stamp Rally",
+    "titleJa": "JR西日本・阪急・京阪・京都市営地下鉄でめぐる「京都あちこちスタンプラリー」を実施します！",
+    "organizer": "JR西日本",
+    "description": "Official commemorative stamp rally organized by JR西日本. Collect stamps across participating stations and venues between 2027-01-08 and 2027-03-15 to claim exclusive collector rewards.",
+    "validFrom": "2027-01-08",
+    "validUntil": "2027-03-15",
+    "stampIds": [
+      "eki-kyoto",
+      "eki-jrt-kyoto"
+    ],
+    "reward": "をプレゼントします",
+    "rewardJa": "をプレゼントします",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000002534.000095753.html",
+    "source": "PR TIMES (JR西日本)"
+  },
+  {
+    "id": "推しの金魚を押してつくる自分だけの金魚鉢新感覚スタンプラリーが奈良金魚ミュージアムで本日開始",
+    "title": "株式会社UWS ENTERTAINMENT Commemorative Stamp Rally",
+    "titleJa": "“推し”の金魚を“押し”てつくる、自分だけの金魚鉢！新感覚スタンプラリーが奈良金魚ミュージアムで本日開始",
+    "organizer": "株式会社UWS ENTERTAINMENT",
+    "description": "Official commemorative stamp rally organized by 株式会社UWS ENTERTAINMENT. Collect stamps across participating stations and venues between 2026-12-16 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-16",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "します（※なくなり次第終了）",
+    "rewardJa": "します（※なくなり次第終了）",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000158.000070875.html",
+    "source": "PR TIMES (株式会社UWS ENTERTAINMENT)"
+  },
+  {
+    "id": "垂水なぎさ海道をめぐるデジタルスタンプラリーで健康増進-歩いてクーポン-回遊性や店舗効果検証-神戸新聞社神戸市など実証実",
+    "title": "神戸新聞社 Commemorative Stamp Rally",
+    "titleJa": "垂水なぎさ海道をめぐるデジタルスタンプラリーで健康増進 歩いてクーポン 回遊性や店舗効果検証 神戸新聞社、神戸市など実証実験",
+    "organizer": "神戸新聞社",
+    "description": "Official commemorative stamp rally organized by 神戸新聞社. Collect stamps across participating stations and venues between 2026-12-16 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-16",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-jr-maiko",
+      "eki-jr-tarumi"
+    ],
+    "reward": "オリジナル記念ステッカー・記念品",
+    "rewardJa": "オリジナル記念ステッカー・記念品",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000370.000006053.html",
+    "source": "PR TIMES (神戸新聞社)"
+  },
+  {
+    "id": "新橋日比谷のアンテナショップ４館連携イベントお雑煮スタンプラリーを開催",
+    "title": "奈良県 Commemorative Stamp Rally",
+    "titleJa": "新橋・日比谷のアンテナショップ４館連携イベント「お雑煮スタンプラリー」を開催！",
+    "organizer": "奈良県",
+    "description": "Official commemorative stamp rally organized by 奈良県. Collect stamps across participating stations and venues between 2026-12-16 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-16",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "は選べません",
+    "rewardJa": "は選べません",
+    "bannerGradient": "from-emerald-600 via-teal-600 to-sky-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000702.000142065.html",
+    "source": "PR TIMES (奈良県)"
+  },
+  {
+    "id": "冬の横浜と札幌がオープンワールドrpg原神の世界にver73リリース記念の大規模オフラインイベント雪国からのファンタジア",
+    "title": "株式会社TWIN PLANET Commemorative Stamp Rally",
+    "titleJa": "冬の横浜と札幌がオープンワールドRPG『原神』の世界に！Ver.7.3リリース記念の大規模オフラインイベント「雪国からのファンタジア」開幕！特別装飾・スタンプラリー・ポップアップストアを2都市で実施",
+    "organizer": "株式会社TWIN PLANET",
+    "description": "Official commemorative stamp rally organized by 株式会社TWIN PLANET. Collect stamps across participating stations and venues between 2026-12-16 and 2027-01-16 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-16",
+    "validUntil": "2027-01-16",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "キャンペーンも行います",
+    "rewardJa": "キャンペーンも行います",
+    "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000001028.000025517.html",
+    "source": "PR TIMES (株式会社TWIN PLANET)"
   }
 ]
