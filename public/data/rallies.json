@@ -2500,5 +2500,73 @@
     "bannerGradient": "from-purple-700 via-fuchsia-600 to-pink-800",
     "officialUrl": "https://prtimes.jp/main/html/rd/p/000001028.000025517.html",
     "source": "PR TIMES (株式会社TWIN PLANET)"
+  },
+  {
+    "id": "ｊｒ東日本-トレインスタンプラリー２０２７-４０年の軌跡と未来への進化を開催",
+    "title": "東日本旅客鉄道株式会社 Commemorative Stamp Rally",
+    "titleJa": "「ＪＲ東日本　トレインスタンプラリー２０２７　－４０年の軌跡と未来への進化－」を開催！",
+    "organizer": "東日本旅客鉄道株式会社",
+    "description": "Official commemorative stamp rally organized by 東日本旅客鉄道株式会社. Collect stamps across participating stations and venues between 2027-01-08 and 2027-03-07 to claim exclusive collector rewards.",
+    "validFrom": "2027-01-08",
+    "validUntil": "2027-03-07",
+    "stampIds": [
+      "eki-shinkansen-shinaomori",
+      "eki-shinkansen-sendai",
+      "eki-shinkansen-nagano",
+      "eki-shinkansen-niigata",
+      "eki-metro-ueno",
+      "eki-yamanote-ueno",
+      "event-pokemon-ueno",
+      "shop-jr-aomori",
+      "shop-jr-akita",
+      "shop-jr-yamagata",
+      "shop-usuitouge",
+      "museum-omiya-railwaymuseum"
+    ],
+    "reward": "を数量限定でプレゼントします",
+    "rewardJa": "を数量限定でプレゼントします",
+    "bannerGradient": "from-amber-600 via-yellow-600 to-lime-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000098.000124944.html",
+    "source": "PR TIMES (東日本旅客鉄道株式会社)"
+  },
+  {
+    "id": "新橋日比谷地区の4つのアンテナショップによる新春共同企画お雑煮スタンプラリーを1月2日土より開催",
+    "title": "鳥取県 Commemorative Stamp Rally",
+    "titleJa": "新橋・日比谷地区の4つのアンテナショップによる新春共同企画！「お雑煮スタンプラリー」を1月2日（土）より開催",
+    "organizer": "鳥取県",
+    "description": "Official commemorative stamp rally organized by 鳥取県. Collect stamps across participating stations and venues between 2026-12-17 and 2026-12-31 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-17",
+    "validUntil": "2026-12-31",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "は選べません",
+    "rewardJa": "は選べません",
+    "bannerGradient": "from-red-700 via-rose-600 to-pink-800",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000263.000078201.html",
+    "source": "PR TIMES (鳥取県)"
+  },
+  {
+    "id": "jr東日本-トレインスタンプラリー2027",
+    "title": "東日本 トレインスタンプラリー2027 Commemorative Stamp Rally",
+    "titleJa": "JR東日本 トレインスタンプラリー2027",
+    "organizer": "東日本 トレインスタンプラリー2027",
+    "description": "Official commemorative stamp rally organized by 東日本 トレインスタンプラリー2027. Collect stamps across participating stations and venues between 2027-01-08 and 2027-03-07 to claim exclusive collector rewards.",
+    "validFrom": "2027-01-08",
+    "validUntil": "2027-03-07",
+    "stampIds": [
+      "eki-shinkansen-tsuruga",
+      "eki-metro-tokyo",
+      "eki-yamanote-tokyo",
+      "event-pokemon-tokyo",
+      "eki-jrt-tokyo"
+    ],
+    "reward": "引換店舗での700円以上の買い物で、メインビジュアルのアクリルスタンド、「シンカリオン」コラボステッカー、「コンプリートスタンプ帳」をプレゼント",
+    "rewardJa": "引換店舗での700円以上の買い物で、メインビジュアルのアクリルスタンド、「シンカリオン」コラボステッカー、「コンプリートスタンプ帳」をプレゼント",
+    "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
+    "officialUrl": "https://www.tetsudo.com/event/62871/",
+    "source": "Tetsudo.com (東日本 トレインスタンプラリー2027)"
   }
 ]
