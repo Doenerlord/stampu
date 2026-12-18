@@ -2568,5 +2568,24 @@
     "bannerGradient": "from-indigo-600 via-blue-600 to-cyan-800",
     "officialUrl": "https://www.tetsudo.com/event/62871/",
     "source": "Tetsudo.com (東日本 トレインスタンプラリー2027)"
+  },
+  {
+    "id": "新潟県津南の冬を楽しむスタンプラリーつなんの旅帳冬編が1219土スタート",
+    "title": "株式会社DI Palette Commemorative Stamp Rally",
+    "titleJa": "新潟県津南の冬を楽しむスタンプラリー～つなんの旅帳～冬編が12／19（土）スタート",
+    "organizer": "株式会社DI Palette",
+    "description": "Official commemorative stamp rally organized by 株式会社DI Palette. Collect stamps across participating stations and venues between 2026-12-19 and 2027-02-28 to claim exclusive collector rewards.",
+    "validFrom": "2026-12-19",
+    "validUntil": "2027-02-28",
+    "stampIds": [
+      "eki-metro-tokyo",
+      "eki-metro-shinjuku",
+      "eki-metro-ueno"
+    ],
+    "reward": "には、雪国ならではの甘みが魅力の「雪下にんじん」や、地元ブランド豚「つなんポーク」など、津南町の特産品を用意しています",
+    "rewardJa": "には、雪国ならではの甘みが魅力の「雪下にんじん」や、地元ブランド豚「つなんポーク」など、津南町の特産品を用意しています",
+    "bannerGradient": "from-rose-600 via-orange-500 to-amber-700",
+    "officialUrl": "https://prtimes.jp/main/html/rd/p/000000010.000170699.html",
+    "source": "PR TIMES (株式会社DI Palette)"
   }
 ]
